@@ -1,0 +1,11 @@
+DISEÑO DE FLUJO DE NOTIFICACIÓN AUTOMÁTICA
+
+1. Evento que activa la automatización:
+El flujo de n8n se dispara mediante un Webhook que se ejecuta de manera inmediata cada vez que una causa de la base de datos alcanza la meta establecida de firmas o apoyos comunitarios.
+
+2. Mensaje enviado a Telegram:
+Se envía una notificación directa al canal de coordinación del comité comunitario con el siguiente formato:
+"🎉 ¡Meta alcanzada! La causa '[Título_de_la_Causa]' ha recolectado el total de apoyos requeridos. El documento PDF formal ha sido generado automáticamente en el sistema y se encuentra listo para su descarga y trámite administrativo."
+
+3. Información que NO debe enviarse por seguridad:
+Para salvaguardar la integridad de los datos, nunca se transmitirán por Telegram datos sensibles de los participantes como números de cédula, correos electrónicos personales, direcciones de domicilio físicas, comentarios privados del foro o credenciales de acceso técnico del servidor.

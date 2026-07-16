@@ -1,0 +1,23 @@
+ESQUEMA DE BASE DE DATOS - PETICIÓN EN 3 CLICS
+
+Entidad: Causa
+Campos:
+- id (Entero, Clave Primaria)
+- titulo (Texto)
+- descripcion (Texto)
+- fecha (Fecha y hora de creación)
+
+Propósito:
+Almacena de forma permanente los detalles principales de las iniciativas ciudadanas levantadas en la plataforma, sirviendo como el registro maestro de los proyectos que buscan apoyo comunitario.
+
+--------------------------------------------------
+
+Entidad: Apoyo
+Campos:
+- id (Entero, Clave Primaria)
+- causa_id (Entero, Clave Foránea que conecta con la Causa)
+- nombre (Texto, iniciales o seudónimo del usuario para proteger su privacidad)
+- fecha (Fecha y hora en que se otorgó el apoyo)
+
+Propósito:
+Registra individualmente cada voto de apoyo que recibe una causa específica, permitiendo vincular de manera auditable y segura cuántos ciudadanos respaldan un proyecto sin violar su privacidad.

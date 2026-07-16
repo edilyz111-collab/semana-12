@@ -1,0 +1,7 @@
+FLUJO OPERATIVO DEL SISTEMA "PETICIÓN EN 3 CLICS"
+
+1. Creación de la propuesta: Un ciudadano autenticado ingresa a la plataforma y redacta una causa comunitaria (por ejemplo, reparación de un parque), ingresando título y descripción.
+2. Almacenamiento y publicación: El sistema registra la nueva causa en la base de datos de manera organizada y la muestra públicamente en el muro de iniciativas activas.
+3. Recolección de firmas digitales: Otros miembros de la comunidad ingresan a la plataforma, leen la iniciativa y registran su apoyo seguro presionando un solo botón.
+4. Monitoreo y consolidación: El servidor procesa los apoyos en tiempo real, actualiza el contador de firmas y valida que no existan votos duplicados para garantizar la transparencia.
+5. Generación del documento formal: Al alcanzar la meta de apoyos o por solicitud del creador, el sistema compila la información y genera automáticamente un documento PDF formal listo para descargar, imprimir y presentar ante las autoridades locales.
